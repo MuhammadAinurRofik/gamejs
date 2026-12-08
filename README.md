@@ -24,20 +24,20 @@ Koleksi game berbasis web interaktif (2D & 3D) yang dibangun menggunakan **HTML5
 ### 1. Minicraft (3D Sandbox & Arcade Hub)
 | Menu Utama | Panduan Kontrol | Gameplay Dunia 3D |
 | :---: | :---: | :---: |
-| ![Menu Minicraft](images/Screenshot%202026-09-23%20094752.jpg) | ![Cara Bermain](images/Screenshot%202026-09-23%20094808.png) | ![Gameplay Minicraft](images/Screenshot%202026-09-23%20095157.jpg) |
+| ![Menu Minicraft](images/Screenshot%202026-09-23%20094752.png) | ![Cara Bermain](images/Screenshot%202026-09-23%20094808.png) | ![Gameplay Minicraft](images/Screenshot%202026-09-23%20095157.png) |
 
 ### 2. Arcade Game List (Select Game)
-![Select Game](images/Screenshot%202026-09-23%20095230.jpg)
+![Select Game](images/Screenshot%202026-09-23%20095230.png)
 
 ### 3. Space Defender
 | Pilih Karakter Pesawat | Pilih Level & Boss | Pertempuran Boss UFO |
 | :---: | :---: | :---: |
-| ![Pilih Karakter](images/Screenshot%202026-09-23%20095249.jpg) | ![Pilih Level](images/Screenshot%202026-09-23%20095300.jpg) | ![Gameplay Space Defender](images/Screenshot%202026-09-23%20095349.jpg) |
+| ![Pilih Karakter](images/Screenshot%202026-09-23%20095249.png) | ![Pilih Level](images/Screenshot%202026-09-23%20095300.png) | ![Gameplay Space Defender](images/Screenshot%202026-09-23%20095349.png) |
 
 ### 4. Mini Games Lainnya
 | Maze Runner 3D | Super Mario 64 Style | Matching String (SQL Quiz) |
 | :---: | :---: | :---: |
-| ![Maze Runner 3D](images/Screenshot%202026-09-23%20095444.jpg) | ![Super Mario 3D](images/Screenshot%202026-09-23%20095541.png) | ![Matching String](images/Screenshot%202026-09-23%20095604.jpg) |
+| ![Maze Runner 3D](images/Screenshot%202026-09-23%20095444.png) | ![Super Mario 3D](images/Screenshot%202026-09-23%20095541.png) | ![Matching String](images/Screenshot%202026-09-23%20095604.png) |
 
 ---
 
