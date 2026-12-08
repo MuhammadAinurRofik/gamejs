@@ -2,6 +2,8 @@
 
 Koleksi game berbasis web interaktif (2D & 3D) yang dibangun menggunakan **HTML5, CSS3, JavaScript**, dan **Three.js**. Proyek ini menghadirkan pengalaman bermain langsung di browser—mulai dari dunia *sandbox* 3D bergaya Minecraft sebagai *hub* utama hingga berbagai mini-game klasik yang mendukung perangkat **Desktop** maupun **Mobile**.
 
+![Minicraft Arcade Hub](images/Screenshot%202026-09-23%20094752.jpg)
+
 ---
 
 ## 🎮 Daftar Game
@@ -14,6 +16,28 @@ Koleksi game berbasis web interaktif (2D & 3D) yang dibangun menggunakan **HTML5
 | 4 | **Maze Runner 3D** | 3D FPS / Labirin | Menjelajahi labirin 3D gelap dengan pencahayaan dinamis, menembak monster, dan menyelesaikan tantangan hingga **7 Level**. | `maze_runner/` |
 | 5 | **Super Mario 64 Style** | 3D Platformer | Petualangan platformer 3D lengkap dengan koleksi koin, rintangan musuh, dan sistem skor (**2 Level**). | `super_mario/` |
 | 6 | **Space Defender** | 2D Space Shooter | Pertempuran luar angkasa dengan pilihan 3 pesawat unik (*Striker, Tanker, Speeder*), 3 tingkat kesulitan, dan pertarungan melawan *Boss*. | `space_defender.html` |
+
+---
+
+## 📸 Tangkapan Layar (Screenshots)
+
+### 1. Minicraft (3D Sandbox & Arcade Hub)
+| Menu Utama | Panduan Kontrol | Gameplay Dunia 3D |
+| :---: | :---: | :---: |
+| ![Menu Minicraft](images/Screenshot%202026-09-23%20094752.jpg) | ![Cara Bermain](images/Screenshot%202026-09-23%20094808.png) | ![Gameplay Minicraft](images/Screenshot%202026-09-23%20095157.jpg) |
+
+### 2. Arcade Game List (Select Game)
+![Select Game](images/Screenshot%202026-09-23%20095230.jpg)
+
+### 3. Space Defender
+| Pilih Karakter Pesawat | Pilih Level & Boss | Pertempuran Boss UFO |
+| :---: | :---: | :---: |
+| ![Pilih Karakter](images/Screenshot%202026-09-23%20095249.jpg) | ![Pilih Level](images/Screenshot%202026-09-23%20095300.jpg) | ![Gameplay Space Defender](images/Screenshot%202026-09-23%20095349.jpg) |
+
+### 4. Mini Games Lainnya
+| Maze Runner 3D | Super Mario 64 Style | Matching String (SQL Quiz) |
+| :---: | :---: | :---: |
+| ![Maze Runner 3D](images/Screenshot%202026-09-23%20095444.jpg) | ![Super Mario 3D](images/Screenshot%202026-09-23%20095541.png) | ![Matching String](images/Screenshot%202026-09-23%20095604.jpg) |
 
 ---
 
@@ -31,6 +55,7 @@ Koleksi game berbasis web interaktif (2D & 3D) yang dibangun menggunakan **HTML5
 ├── index.html                 # Halaman utama (Minicraft 3D Sandbox & Hub)
 ├── gamelist.html              # Menu daftar game bergaya arcade retro
 ├── space_defender.html        # Game 2D Space Defender + Boss Fight
+├── images/                    # Folder tangkapan layar (screenshots) untuk README
 ├── matching_string/           # Game tebak kata & perintah SQL
 │   ├── bggame.html            # Menu utama Matching String
 │   ├── selectlevel.html       # Halaman pemilihan level (Level 1 - 3)
