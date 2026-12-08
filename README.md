@@ -2,7 +2,7 @@
 
 Koleksi game berbasis web interaktif (2D & 3D) yang dibangun menggunakan **HTML5, CSS3, JavaScript**, dan **Three.js**. Proyek ini menghadirkan pengalaman bermain langsung di browser—mulai dari dunia *sandbox* 3D bergaya Minecraft sebagai *hub* utama hingga berbagai mini-game klasik yang mendukung perangkat **Desktop** maupun **Mobile**.
 
-![Minicraft Arcade Hub](images/Screenshot%202026-09-23%20094752.jpg)
+![Minicraft Arcade Hub](images/Screenshot%202026-09-23%20094752.png)
 
 ---
 
